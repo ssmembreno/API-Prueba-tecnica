@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Database\Seeder;
 use App\Models\Property;
 use Illuminate\Support\Str;
+use Carbon\Carbon;
 
 class PropertySeeder extends Seeder
 {
@@ -32,8 +33,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'neighborhood',
                 'zone_id' => 1,
-                'created_at' => $now,
-                'updated_at' => $now,
+                'created_at' => Carbon::create(2026, 1, 13, 9, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 9, 0, 0),
             ],
             [
                 'ulid' => (string) Str::ulid(),
@@ -54,8 +55,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'location',
                 'zone_id' => 5,
-                'created_at' => $now,
-                'updated_at' => $now,
+                'created_at' => Carbon::create(2026, 1, 13, 10, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 10, 0, 0),
             ],
             [
                 'ulid' => (string) Str::ulid(),
@@ -76,8 +77,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'district',
                 'zone_id' => 2,
-                'created_at' => $now,
-                'updated_at' => $now,
+                'created_at' => Carbon::create(2026, 1, 13, 11, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 11, 0, 0),
             ],
             [
                 'ulid' => (string) Str::ulid(),
@@ -98,8 +99,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'location',
                 'zone_id' => 5,
-                'created_at' => $now,
-                'updated_at' => $now,
+                'created_at' => Carbon::create(2026, 1, 13, 12, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 12, 0, 0),
             ],
             [
                 'ulid' => (string) Str::ulid(),
@@ -120,8 +121,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'municipality',
                 'zone_id' => 3,
-                'created_at' => $now->copy()->subDays(1),
-                'updated_at' => $now->copy()->subDays(1),
+                'created_at' => Carbon::create(2026, 1, 13, 13, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 13, 0, 0),
             ],
             [
                 'ulid' => (string) Str::ulid(),
@@ -142,8 +143,8 @@ class PropertySeeder extends Seeder
                 'secondary_user_id' => null,
                 'zone_type' => 'district',
                 'zone_id' => 2,
-                'created_at' => $now->copy()->subDays(2),
-                'updated_at' => $now->copy()->subDays(2),
+                'created_at' => Carbon::create(2026, 1, 13, 14, 0, 0),
+                'updated_at' => Carbon::create(2026, 1, 13, 14, 0, 0),
             ],
         [
             'ulid' => (string) Str::ulid(),
@@ -164,8 +165,8 @@ class PropertySeeder extends Seeder
             'secondary_user_id' => null,
             'zone_type' => 'region',
             'zone_id' => 4,
-            'created_at' => $now->copy()->subHours(5),
-            'updated_at' => $now->copy()->subHours(5),
+            'created_at' => Carbon::create(2026, 1, 13, 15, 0, 0),
+            'updated_at' => Carbon::create(2026, 1, 13, 15, 0, 0),
         ],
         [
             'ulid' => (string) Str::ulid(),
@@ -186,8 +187,8 @@ class PropertySeeder extends Seeder
             'secondary_user_id' => null,
             'zone_type' => 'neighborhood',
             'zone_id' => 1,
-            'created_at' => $now->copy()->subHours(10),
-            'updated_at' => $now->copy()->subHours(10),
+            'created_at' => Carbon::create(2026, 1, 13, 16, 0, 0),
+            'updated_at' => Carbon::create(2026, 1, 13, 16, 0, 0),
         ],
 
         ]);
